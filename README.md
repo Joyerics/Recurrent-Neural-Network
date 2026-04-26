@@ -107,7 +107,7 @@ How to Run the Project
 
 Clone the repository:
 
-git clone https://github.com/your-username/rnn-llms.git
+git clone https://github.com/Joyerics/Recurrent-Neural-Network,git
 
 
 Install required dependencies:
